@@ -1,0 +1,18 @@
+div{
+    margin: 5px;
+    height: 50%;
+    border: 2px solid black;
+}
+#box1{
+    display : block;
+}
+#box2{
+    display : inline;
+    width: 200px;
+    height: 100px;
+}
+#box3{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
