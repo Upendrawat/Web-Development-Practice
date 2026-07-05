@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --color: rgb(154, 163, 218);
+            --brdrcolor: black;
+            --boxcolor: rgb(190, 188, 188);
+            --padding-space: 10px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav {
+            border: 2px solid var(--brdrcolor);
+            width: 50vw;
+            height: 50vh;
+            padding: var(--padding-space);
+            background-color: var(--color);
+        }
+
+        .container{
+            display: flex;
+        }
+
+        .box {
+            border: 1px solid var(--brdrcolor);
+            width: 55%;
+            height: 70px;
+            background-color: var(--boxcolor);
+            margin: 5px;
+            padding: var(--padding-space);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="container">
+            <div class="box box1">
+                Box1
+            </div>
+            <div class="box box2">
+                Box2
+            </div>
+            <div class="box box3">
+                Box3
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
