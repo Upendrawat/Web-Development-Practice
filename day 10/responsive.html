@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --brdr: 2px solid black;
+            --bg1: rgb(27, 170, 141);
+            --bg2: rgb(254, 238, 87);
+            --brdrad: 10px;
+            --margn: 10px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .header {
+            position: fixed;
+            border: var(--brdr);
+            width: 100vw;
+            height: 80px;
+            text-align: center;
+            background-color: rgb(155, 155, 229);
+            top: 0;
+        }
+
+        .ul_head {
+            display: flex;
+            list-style: none;
+        }
+
+        .ul_head li {
+            margin: auto;
+            padding: 20px 30px;
+            font-size: 22px;
+        }
+
+        .container {
+            border: var(--brdr);
+            margin-top: 90px;
+            width: 100vw;
+            height: 80vh;
+            background-color: var(--bg1);
+            display: flex;
+            justify-content: center;
+            text-align: center;
+
+        }
+
+        .class {
+            width: 40vw;
+            height: 50%;
+            border: var(--brdr);
+            margin: var(--margn);
+            background-color: var(--bg2);
+        }
+
+        .txtimg{
+            display: flex;
+        }
+
+        .textbox {
+            border: var(--brdr);
+            width: 80vw;
+            height: 15vh;
+            font-size: 25px;
+            border-radius: var(--brdrad);
+            margin: var(--margn);
+            background-color: gray;
+            color: white;
+        }
+
+        .textbox>p{
+            margin:var(--margn);
+            padding: 10px;
+        }
+
+        .img {
+            position: fixed;
+            float: right;
+            bottom: 20px;
+            right: 10px;
+            margin: var(--margn);
+        }
+
+        .img img {
+            border-radius: 90px;
+        }
+
+        .footer{
+            width: 100vw;
+            border: var(--brdr);
+            height: 60px;
+            background-color:rgb(87, 201, 254)
+        }
+
+        .footer>p{
+            margin:var(--margn);
+            padding: 10px;
+            font-size: 25px;
+        }
+
+        @media only screen and (max-width: 700px){
+            .container{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="parent_head">
+        <div class="header">
+            <ul class="ul_head">
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact us</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="class class1">
+            This my box1
+        </section>
+
+        <section class="class class2">
+            This is my box2
+        </section>
+    </div>
+
+    <div class="txtimg">
+        <div class="textbox">
+            <p>Welcome to this page here <mark>i am practising</mark> <del>yeah</del> how to make a web using html css
+            </p>
+        </div>
+
+        <div class="img">
+            <img width="150" src="https://cdn.pixabay.com/photo/2017/07/24/19/57/tiger-2535888_640.jpg"
+                alt="Tiger image">
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <p>this is my footer tag</p>
+    </div>
+
+</body>
+
+</html>
